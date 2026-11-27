@@ -106,10 +106,6 @@ rawalpindi-environmental-monitor/
 ├── index.html
 ├── style.css
 ├── app.js
-├── screenshots/
-│   ├── dashboard.png
-│   ├── satellite.png
-│   └── popup.png
 └── README.md
 ```
 
