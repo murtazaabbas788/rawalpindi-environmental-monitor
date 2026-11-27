@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rawalpindi Environmental Monitor</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.6.1/ol.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Rawalpindi Environmental Monitor</h1>
+            <p>Regional Weather Monitoring Web GIS</p>
+        </div>
+
+        <div class="header-actions">
+            <span id="status">Connecting...</span>
+            <button id="refresh" aria-label="Refresh weather">↻ Refresh</button>
+            <button id="menu" aria-expanded="false"
+                aria-controls="sidebar">☰ Controls</button>
+        </div>
+    </header>
+
+    <main>
+
+        <aside id="sidebar">
+            <h2>Study Area</h2>
+            <p>Rawalpindi District, Punjab, Pakistan</p>
+
+            <section>
+                <h3>Monitoring Locations</h3>
+                <div id="locations"></div>
+            </section>
+
+            <section>
+                <h3>Basemap Control</h3>
+
+                <label>
+                    <input type="radio" name="basemap" value="osm" checked>
+                    OpenStreetMap
+                </label>
+
+                <label>
+                    <input type="radio" name="basemap" value="satellite">
+                    Esri Satellite
+                </label>
+            </section>
+
+            <section>
+                <h3>Operational Layers</h3>
+
+                <label>
+                    <input type="checkbox" id="markers" checked>
+                    Weather markers
+                </label>
+
+                <label>
+                    <input type="checkbox" id="labels" checked>
+                    Location labels
+                </label>
+            </section>
+
+            <section>
+                <h3>Data Source</h3>
+                <p>Weather: Open-Meteo API</p>
+                <p>Mapping library: OpenLayers</p>
+                <p>Refresh interval: 5 minutes</p>
+
+                <a id="apiLink" target="_blank"
+                    rel="noopener noreferrer">View API Request ↗</a>
+            </section>
+        </aside>
+
+        <div class="map-area">
+
+            <div id="map"></div>
+
+            <button id="reset">⌖ Reset View</button>
+
+            <details id="legend" class="legend" open>
+                <summary>Temperature Legend</summary>
+
+                <div><i style="background:#2563eb"></i> Cold <small>&lt;10°C</small></div>
+                <div><i style="background:#0d9488"></i> Cool <small>10–&lt;20°C</small></div>
+                <div><i style="background:#65a30d"></i> Moderate <small>20–&lt;25°C</small></div>
+                <div><i style="background:#d97706"></i> Warm <small>25–&lt;35°C</small></div>
+                <div><i style="background:#dc2626"></i> Hot <small>≥35°C</small></div>
+                <div><i style="background:#94a3b8"></i> No data</div>
+            </details>
+
+            <div id="popup" class="popup" hidden>
+                <button id="close" aria-label="Close popup">×</button>
+                <div id="popupContent"></div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <span>Web GIS Applications — MET418</span>
+        <span>Weather data: Open-Meteo</span>
+        <span id="updated">Last updated: —</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/ol@10.6.1/dist/ol.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
