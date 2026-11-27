@@ -105,19 +105,6 @@ rawalpindi-environmental-monitor/
 └── README.md
 ```
 
-## Getting Started
-
-1. Clone or download this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` using the Live Server extension.
-4. Explore the interactive map and weather information.
-
-An active internet connection is required to retrieve weather
-data, mapping libraries and basemap tiles.
-
-No additional packages or backend configuration are required.
-
-
 ## Data Sources and References
 
 - [Open-Meteo](https://open-meteo.com/)
