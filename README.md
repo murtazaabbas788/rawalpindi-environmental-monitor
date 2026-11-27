@@ -18,10 +18,6 @@ spatial visualization.
 The application operates entirely on the frontend without requiring
 a database, backend server or weather API key.
 
-## Application Preview
-
-![Application Preview](screenshots/dashboard.png)
-
 ## Key Features
 
 - Current weather data through the Open-Meteo API.
