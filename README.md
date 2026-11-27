@@ -121,15 +121,6 @@ data, mapping libraries and basemap tiles.
 
 No additional packages or backend configuration are required.
 
-## Application Screenshots
-
-### Satellite Basemap
-
-![Satellite Basemap](screenshots/satellite.png)
-
-### Interactive Weather Popup
-
-![Weather Popup](screenshots/popup.png)
 
 ## Data Sources and References
 
